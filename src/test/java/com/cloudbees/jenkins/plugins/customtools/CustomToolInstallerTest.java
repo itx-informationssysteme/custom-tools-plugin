@@ -56,7 +56,7 @@ public class CustomToolInstallerTest {
 
     @Test
     public void testSmoke() throws IOException, InterruptedException {
-        VirtualChannel channel = Jenkins.getActiveInstance().getChannel();
+        VirtualChannel channel = Jenkins.get().getChannel();
         EnvVars envVars = new EnvVars();
 
 

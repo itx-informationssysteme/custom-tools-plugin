@@ -21,7 +21,7 @@ import hudson.Extension;
 import hudson.model.AbstractDescribableImpl;
 import hudson.model.Descriptor;
 import java.io.Serializable;
-import javax.annotation.Nonnull;
+import edu.umd.cs.findbugs.annotations.NonNull;
 import org.kohsuke.stapler.DataBoundConstructor;
 
 /**
@@ -33,14 +33,14 @@ public class ToolVersionConfig extends AbstractDescribableImpl<ToolVersionConfig
         implements Serializable {
 
     public static final ToolVersionConfig DEFAULT = null;
-    private final @Nonnull ExtendedChoiceParameterDefinition versionsListSource;
+    private final @NonNull ExtendedChoiceParameterDefinition versionsListSource;
 
     @DataBoundConstructor
-    public ToolVersionConfig(@Nonnull ExtendedChoiceParameterDefinition versionsListSource) {
+    public ToolVersionConfig(@NonNull ExtendedChoiceParameterDefinition versionsListSource) {
         this.versionsListSource = versionsListSource;
     }
 
-    public @Nonnull ExtendedChoiceParameterDefinition getVersionsListSource() {
+    public @NonNull ExtendedChoiceParameterDefinition getVersionsListSource() {
         return versionsListSource;
     }
 

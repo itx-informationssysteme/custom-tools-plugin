@@ -21,7 +21,7 @@ import hudson.tools.ToolInstallation;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Locale;
-import javax.annotation.Nonnull;
+import edu.umd.cs.findbugs.annotations.NonNull;
 
 /**
  * Provides helper for tool version handling.
@@ -55,7 +55,7 @@ public class ToolVersionHelper {
      * Gets list of versioned tools.
      * @return List of tools, which have versions specified
      */
-    public static @Nonnull List<CustomTool> getAllVersionedTools() {
+    public static @NonNull List<CustomTool> getAllVersionedTools() {
         CustomTool.DescriptorImpl tools = ToolInstallation.all().get(CustomTool.DescriptorImpl.class);
         List<CustomTool> res = new LinkedList<>();
         if (tools != null ) {
