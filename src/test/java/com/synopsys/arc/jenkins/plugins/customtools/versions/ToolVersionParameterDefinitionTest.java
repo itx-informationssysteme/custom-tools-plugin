@@ -64,8 +64,13 @@ public class ToolVersionParameterDefinitionTest {
     private static final String TEST_TOOL_NAME="test";
     private static final ToolVersionConfig versionConfig = new ToolVersionConfig(
             new ExtendedChoiceParameterDefinition("TOOL_VERSION",
-                    ExtendedChoiceParameterDefinition.PARAMETER_TYPE_TEXT_BOX
-                    , "5", null, null, "5", null, null, false, 5, "description")
+                    ExtendedChoiceParameterDefinition.PARAMETER_TYPE_TEXT_BOX,
+                    "5", null,
+                    null, null, null, null, null, null,
+                    "5", null, null, null, null, null, null,
+                    null, null, null, null, null, null, null, null, null,
+                    false, false, 5,
+                    "description", null)
     );
 
     private void setupVersionedTool() throws Exception {

@@ -33,9 +33,12 @@ public class ToolVersionHelper {
         return new ExtendedChoiceParameterDefinition(
                 getDefaultVersionVariableName(toolName),
                 ExtendedChoiceParameterDefinition.PARAMETER_TYPE_TEXT_BOX,
-                "default", null, null,
-                "default", null, null,
-                false, 1, "Default version stub"
+                "default", null,
+                null, null, null, null, null, null,
+                "default", null, null, null, null, null, null,
+                null, null, null, null, null, null, null, null, null,
+                false, false, 1,
+                "Default version stub", null
                 );
     }
 

@@ -63,7 +63,14 @@
     <dependency>
       <groupId>org.jenkins-ci.plugins</groupId>
       <artifactId>extended-choice-parameter</artifactId>
-      <version>0.28</version>
+      <version>388.ve7b_d0b_920e10</version>
+    </dependency>
+    <!-- commons-lang 2.x is no longer bundled in Jenkins 2.579+ core;
+         extended-choice-parameter still requires it at runtime -->
+    <dependency>
+      <groupId>commons-lang</groupId>
+      <artifactId>commons-lang</artifactId>
+      <version>2.6</version>
     </dependency>
     <dependency>
       <groupId>org.jenkins-ci.plugins</groupId>
